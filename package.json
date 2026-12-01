@@ -23,8 +23,8 @@
     "url": "git+https://github.com/LM1LC3N7/gladys-vanderbilt-spc.git"
   },
   "dependencies": {
-    "@gladysassistant/integration-sdk": "^0.16.0",
-    "ws": "^8.18.3"
+    "@gladysassistant/integration-sdk": "^0.16.1",
+    "ws": "^8.23.1"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
