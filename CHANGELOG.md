@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for Vanderbilt and Lundix (docs only, no logo on the cover)
+
 ## [0.1.2] - 2026-10-27
 
 ### Changed

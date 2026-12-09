@@ -67,6 +67,7 @@ up to date at the end of every milestone.
   "Test the connection" forgets it).
 - **I5**: a refusal of the credentials kept does not refuse a set: one try
   per press; a success lifts the refusal and resumes the reads.
+- Official logo (rule of Louis 2026-12-05): none. https://www.vanderbiltindustries.com redirects to https://www.acresecurity.com, whose header and footer show the Acre logo only: no Vanderbilt or SPC logo, no press kit, no mention of Vanderbilt in the page or in /legal. Trademark owner not readable: notice names "their respective owners". Lundix: no logo sought.
 
 ## To check on a real gateway
 

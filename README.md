@@ -9,8 +9,9 @@ isolated, alarm). Setting needs no option and does not wait for the periodic
 reads (a part set reads its area first); a set the gateway accepted is not
 sent a second time, except once when an older unset of Gladys still in flight
 overtook it and nothing changed at the panel since; unsetting is off by
-default. Local, no cloud. **Unofficial integration, not
-affiliated with Vanderbilt nor Lundix. Never tested with a real panel yet.**
+default. Local, no cloud. **Unofficial integration. Never tested with a real panel yet.**
+
+Vanderbilt and Lundix, and their logos, are trademarks of their respective owners. This integration is unofficial and is not affiliated with, endorsed or sponsored by Vanderbilt or Lundix.
 
 User documentation: [docs/en.md](docs/en.md) · [docs/fr.md](docs/fr.md).
 

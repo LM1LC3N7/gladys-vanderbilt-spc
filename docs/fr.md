@@ -24,7 +24,7 @@ une zone qui s'ouvre s'affiche en général en moins d'une seconde).
 > passerelle. Plusieurs points sont des hypothèses, listées dans « Limites ».
 > Dites sur le forum de Gladys ce qui marche et ce qui ne marche pas.
 
-Intégration non officielle, sans lien avec Vanderbilt ni Lundix.
+Vanderbilt et Lundix, ainsi que leurs logos, sont des marques de leurs titulaires respectifs. Cette intégration est non officielle, sans lien avec Vanderbilt ni Lundix, et non approuvée par eux.
 
 > **Fausse alarme.** Mettre un secteur en service alors que quelqu'un est à
 > l'intérieur (scène mal réglée, appui par erreur) peut déclencher une fausse

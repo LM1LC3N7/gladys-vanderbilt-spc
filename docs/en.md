@@ -22,7 +22,7 @@ opens usually shows within a second).
 > are assumptions, listed under "Limits". Tell on the Gladys forum what works
 > and what does not.
 
-Unofficial integration, not affiliated with Vanderbilt nor Lundix.
+Vanderbilt and Lundix, and their logos, are trademarks of their respective owners. This integration is unofficial and is not affiliated with, endorsed or sponsored by Vanderbilt or Lundix.
 
 > **False alarm.** Setting an area while someone is inside (a scene set
 > wrongly, a press by mistake) can raise a false alarm: sirens, and a call of
